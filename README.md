@@ -114,4 +114,4 @@ Built with Android Studio (Java). Connects to Firebase Realtime Database to disp
 
 ## Author
 
-**Lina Jbara** — IoT & AI Engineering Student, ISSAT Mahdia
+**Lina Jbara** 
