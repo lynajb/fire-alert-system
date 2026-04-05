@@ -1,0 +1,12 @@
+node_modules/
+.gradle/
+.idea/
+build/
+local.properties
+*.crdownload
+*.zip
+*.rar
+*.exe
+__pycache__/
+*.pyc
+.env
